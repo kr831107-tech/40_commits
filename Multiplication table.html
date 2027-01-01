@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiplication table</title>
+</head>
+<body>
+<input id="x" type="number" value="5">
+<button onclick="make()">Show</button>
+<pre id="o"></pre>
+<script>
+  function make() {
+    let s = '';
+    for (let i = 1; i <= 10; i++) s += `${x.value} x ${i} = ${x.value * i}\n`;
+    o.textContent = s;
+  }
+</script>
+</body>
+</html>

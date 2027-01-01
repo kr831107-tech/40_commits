@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital clock</title>
+</head>
+<body>
+<h1 id="t"></h1>
+<script>
+  const show = () => t.textContent = new Date().toLocaleTimeString();
+  show(); setInterval(show, 1000);
+</script>
+</body>
+</html>

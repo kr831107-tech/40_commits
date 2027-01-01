@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guessing game</title>
+</head>
+<body>
+<p>Guess a number from 1 to 10</p>
+<input id="g" type="number"> <button onclick="check()">Guess</button>
+<p id="m"></p>
+<script>
+  const secret = Math.ceil(Math.random() * 10);
+  function check() {
+    const v = Number(g.value);
+    m.textContent = v === secret ? 'Correct!' : v < secret ? 'Too low' : 'Too high';
+  }
+</script>
+</body>
+</html>
